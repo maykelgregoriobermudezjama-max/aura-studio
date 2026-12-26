@@ -1,0 +1,24 @@
+# Dependencias y builds
+node_modules/
+aura-next/node_modules/
+.next/
+aura-next/.next/
+aura-next/out/
+aura-next/tsconfig.tsbuildinfo
+
+# Variables de entorno / secretos
+.env
+.env.local
+.env.*.local
+aura-next/.env
+aura-next/.env.local
+aura-next/.env.*.local
+
+# Backups / archivos locales pesados
+files.zip
+files (1).zip
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

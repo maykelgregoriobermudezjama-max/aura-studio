@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: aura_studio_pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: aura_user
+      POSTGRES_PASSWORD: aura_password
+      POSTGRES_DB: aura_studio
+    ports:
+      - "5432:5432"
+    volumes:
+      - aura_pg_data:/var/lib/postgresql/data
+
+volumes:
+  aura_pg_data:

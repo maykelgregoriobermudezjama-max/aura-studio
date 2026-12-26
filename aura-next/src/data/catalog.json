@@ -1,0 +1,2112 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Traje Sastre Dos Piezas en Lino Puro Italiano",
+      "price": 340,
+      "originalPrice": 420,
+      "rating": 5,
+      "reviewsCount": 68,
+      "badgeLabel": "Sastrería Artesanal",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Confección desestructurada con hombros naturales y caída italiana. Tejido de lino europeo de hilado noble y forro interior de seda transpirable.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Arena Crudo",
+          "hex": "#DCD4C7",
+          "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#2C2926",
+          "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 102,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Smoking Gala Slim Fit en Terciopelo & Solapa Raso",
+      "price": 490,
+      "originalPrice": 580,
+      "rating": 5,
+      "reviewsCount": 42,
+      "badgeLabel": "Edición Etiqueta Negra",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte smoking contemporáneo con solapa chal en satén puro de seda. Acabado sobrio para ocasiones de estricta gala.",
+      "sizes": [
+        "38R",
+        "40R",
+        "42R",
+        "44R"
+      ],
+      "colors": [
+        {
+          "name": "Negro Absoluto",
+          "hex": "#121110",
+          "image": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 103,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Camisa Resort Cuello Mao en Lino Lavado",
+      "price": 58,
+      "originalPrice": 75,
+      "rating": 4.9,
+      "reviewsCount": 114,
+      "badgeLabel": "Esencial",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte relajado y fresco. Botones cosidos en cruz con concha nacarada natural y cuello mao de porte sobrio.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Marfil",
+          "hex": "#FAF8F5",
+          "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "name": "Arena Suave",
+          "hex": "#C8B9A6",
+          "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 104,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Camiseta Básica Cuello Redondo Algodón Pima",
+      "price": 24,
+      "originalPrice": 32,
+      "rating": 4.9,
+      "reviewsCount": 230,
+      "badgeLabel": "Básico de Lujo",
+      "tag": "sale",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Algodón Pima peruano 100% de fibra extra larga (220 GSM). Tacto aterciopelado que mantiene su forma lavado tras lavado.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Puro",
+          "hex": "#FFFFFF",
+          "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "name": "Negro Carbón",
+          "hex": "#1A1918",
+          "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 105,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Sartorial con Ajustadores de Hebilla",
+      "price": 78,
+      "originalPrice": 95,
+      "rating": 4.9,
+      "reviewsCount": 135,
+      "badgeLabel": "Favorito",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tiro medio-alto sin trabillas de cinturón; incluye ajustadores laterales en latón vintage para ajuste milimétrico de cintura.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Beige Tostado",
+          "hex": "#D5CCBD",
+          "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 106,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Chino Clásico en Gabardina Elástica",
+      "price": 45,
+      "originalPrice": 58,
+      "rating": 4.8,
+      "reviewsCount": 89,
+      "badgeLabel": "Diario Elegante",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Algodón satinado con 3% elastano para movilidad libre. Pernera recta cónica con bolsillos traseros con botón.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Camel Arena",
+          "hex": "#C5A880",
+          "image": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 107,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Mocasines Penny en Cuero Vacuno Suave Cosido Blake",
+      "price": 165,
+      "originalPrice": 210,
+      "rating": 5,
+      "reviewsCount": 52,
+      "badgeLabel": "Hecho en España",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Piel de becerro de grano fino con suela de cuero tratada. Máxima flexibilidad y elegancia sin calcetines.",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        {
+          "name": "Café Moca",
+          "hex": "#54382B",
+          "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 108,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "relojes",
+      "name": "Reloj Cronógrafo Suizo 'Chronos V' Bisel Dorado & Zafiro",
+      "price": 380,
+      "originalPrice": 480,
+      "rating": 5,
+      "reviewsCount": 165,
+      "badgeLabel": "Alta Relojería",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Cristal de zafiro irrayable, movimiento cronógrafo de precisión y correa de becerro legítimo con cierre desplegable.",
+      "sizes": [
+        "40mm",
+        "42mm"
+      ],
+      "colors": [
+        {
+          "name": "Bisel Oro & Cuero Café",
+          "hex": "#D4AF37",
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 109,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "billeteras",
+      "name": "Billetera Bifold Cuero Graneado con Bloqueo RFID",
+      "price": 32,
+      "originalPrice": 45,
+      "rating": 4.9,
+      "reviewsCount": 174,
+      "badgeLabel": "Top Ventas",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "8 ranuras para tarjetas, doble fuelle para billetes estirados y lámina interna certificada anti-clonación RFID.",
+      "sizes": [
+        "Bifold Estándar"
+      ],
+      "colors": [
+        {
+          "name": "Café Moca",
+          "hex": "#5C4033",
+          "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 110,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "fragancias",
+      "subcategory": "perfumes",
+      "name": "Extrait de Parfum 'Oud & Tabac Noir' (100ml)",
+      "price": 135,
+      "originalPrice": 175,
+      "rating": 5,
+      "reviewsCount": 128,
+      "badgeLabel": "Alta Concentración",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Concentración del 30% en aceites de autor: madera de oud de Camboya, tabaco de pipa mielado, incienso y vainilla Bourbon.",
+      "sizes": [
+        "100 ml"
+      ],
+      "colors": [
+        {
+          "name": "Frasco Ébano Mate",
+          "hex": "#1F1C18",
+          "image": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 111,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "accesorios",
+      "name": "Collar Cadena Maciza Eslabón Figaró Oro 18K Vermeil",
+      "price": 49,
+      "originalPrice": 65,
+      "rating": 4.8,
+      "reviewsCount": 95,
+      "badgeLabel": "Joyería Hombre",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Grosor de 4mm. Baño reforzado de 3 micras resistente al agua, perfumes y sudor, con cierre de mosquetón de seguridad.",
+      "sizes": [
+        "50 cm",
+        "55 cm",
+        "60 cm"
+      ],
+      "colors": [
+        {
+          "name": "Oro 18K Vermeil",
+          "hex": "#D4AF37",
+          "image": "https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1569397288884-4d43d6738fbd?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 112,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Blazer Desestructurado en Espiga de Seda & Lino",
+      "price": 220,
+      "originalPrice": 280,
+      "rating": 4.9,
+      "reviewsCount": 64,
+      "badgeLabel": "Edición Riviera",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tejido italiano ultraligero con textura de espiga sutil. Solapas de muesca impecables y doble abertura trasera.",
+      "sizes": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "colors": [
+        {
+          "name": "Azul Marino Intenso",
+          "hex": "#1A2849",
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 113,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Camisa Sartorial en Popelín de Algodón Egipcio Giza",
+      "price": 68,
+      "originalPrice": 88,
+      "rating": 5,
+      "reviewsCount": 78,
+      "badgeLabel": "Corte Ejecutivo",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Hilado doble cabo 120/2 de suavidad sedosa superior. Cuello semicutaway reforzado y puños dobles franceses.",
+      "sizes": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Celeste Suave",
+          "hex": "#D6E4F0",
+          "image": "https://images.unsplash.com/photo-1622450180332-3da1126f10a4?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622450180332-3da1126f10a4?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 114,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Polo en Hilo de Escocia de Punto Fino & Cuero",
+      "price": 52,
+      "originalPrice": 68,
+      "rating": 4.8,
+      "reviewsCount": 82,
+      "badgeLabel": "Textura Fina",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Punto milano en algodón mercerizado de brillo discreto. Tapeta sin botones de estilo retro chic.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Verde Oliva Profundo",
+          "hex": "#3B4436",
+          "image": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 115,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Gurkha Sartorial de Tiro Alto con Pliegues",
+      "price": 85,
+      "originalPrice": 110,
+      "rating": 4.9,
+      "reviewsCount": 57,
+      "badgeLabel": "Diseño Exclusivo",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Cinturón doble cruzado integrado con hebillas de cuerno. Silueta majestuosa con doble pinza frontal inglesa.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Arena Desierto",
+          "hex": "#D8C7A5",
+          "image": "https://images.unsplash.com/photo-1604822106141-d9dccd171fad?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1604822106141-d9dccd171fad?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 116,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Bermuda Sartorial en Lino Puro con Dobladillo Italiano",
+      "price": 48,
+      "originalPrice": 62,
+      "rating": 4.8,
+      "reviewsCount": 46,
+      "badgeLabel": "Verano Riviera",
+      "tag": "sale",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte por encima de la rodilla con bajo vuelto de 4cm. Perfecta para estilismos de terraza estival y náutica.",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Crudo",
+          "hex": "#F5F3EF",
+          "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 117,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Zapatos Oxford Puntera Recta en Piel Boxcalf",
+      "price": 195,
+      "originalPrice": 245,
+      "rating": 5,
+      "reviewsCount": 68,
+      "badgeLabel": "Artesanía Pura",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Construcción cosida con horma anatómica. Acabado brillante a mano con ceras naturales de abejas francesas.",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        {
+          "name": "Negro Royale",
+          "hex": "#111111",
+          "image": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 118,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "relojes",
+      "name": "Reloj Automático 'Heritage Master' Bisel Acero & Zafiro",
+      "price": 320,
+      "originalPrice": 410,
+      "rating": 4.9,
+      "reviewsCount": 92,
+      "badgeLabel": "Movimiento Calibre",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Reserva de marcha de 42 horas, caja hermética a 100 metros y esfera con índices aplicados pulidos a espejo.",
+      "sizes": [
+        "41mm"
+      ],
+      "colors": [
+        {
+          "name": "Acero y Azul Noche",
+          "hex": "#1E2A38",
+          "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 119,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "billeteras",
+      "name": "Tarjetero de Bolsillo Slim en Cuero Cuoio Florentino",
+      "price": 26,
+      "originalPrice": 35,
+      "rating": 4.9,
+      "reviewsCount": 153,
+      "badgeLabel": "Ultra Delgado",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Capacidad para 6 tarjetas esenciales y billetes plegados centrales. Perfil imperceptible en el bolsillo del pantalón.",
+      "sizes": [
+        "10x7 cm"
+      ],
+      "colors": [
+        {
+          "name": "Coñac Toscana",
+          "hex": "#8A4A28",
+          "image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 120,
+      "departments": [
+        "hombre"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "accesorios",
+      "name": "Pulsera de Eslabones Rígidos en Plata de Ley 925 & Ónix",
+      "price": 44,
+      "originalPrice": 58,
+      "rating": 4.8,
+      "reviewsCount": 67,
+      "badgeLabel": "Joyería Fina",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Plata oxidada cepillada con inserción central de gema natural de ónix negro facetado.",
+      "sizes": [
+        "19 cm",
+        "21 cm"
+      ],
+      "colors": [
+        {
+          "name": "Plata Antigua & Ónix",
+          "hex": "#9E9E9E",
+          "image": "https://images.unsplash.com/photo-1676120963306-8969fa6a810e?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1676120963306-8969fa6a810e?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 201,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Vestido Camisero Fluido de Seda Lavada & Lino",
+      "price": 78,
+      "originalPrice": 95,
+      "rating": 5,
+      "reviewsCount": 74,
+      "badgeLabel": "Nuevo",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Caída ultra suave y libre. Silueta relajada con cinturón regulable a tono y botones nacarados cosidos a mano.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Marfil Seda",
+          "hex": "#E8DFC8",
+          "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "name": "Terracota Cálido",
+          "hex": "#C4724C",
+          "image": "https://images.unsplash.com/photo-1728646998199-127b357a464d?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 202,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Vestido Midi Escote Halter en Satén Crema",
+      "price": 95,
+      "originalPrice": 120,
+      "rating": 4.9,
+      "reviewsCount": 112,
+      "badgeLabel": "Fiesta & Noche",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte al bies que acompaña la silueta con delicadeza. Espalda abierta con lazo fluido hasta la cintura.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Champán Crema",
+          "hex": "#F5EFEB",
+          "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 203,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Blazer Sastre Cruzado Femenino en Tono Arena Neutro",
+      "price": 115,
+      "originalPrice": 145,
+      "rating": 4.9,
+      "reviewsCount": 105,
+      "badgeLabel": "Sastrería Femenina",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Doble botonadura con solapa en pico y pinzas anatómicas diseñadas para silueta femenina. Estructura sofisticada que estiliza sin encorsetar.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Arena Crudo",
+          "hex": "#D8CEBE",
+          "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 204,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Fluido Palazzo de Tiro Alto con Pinzas",
+      "price": 58,
+      "originalPrice": 72,
+      "rating": 4.9,
+      "reviewsCount": 145,
+      "badgeLabel": "Favorito",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Pernera ancha que crea movimiento sublime al caminar. Tejido transpirable de alta densidad que no transparenta.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Lino Crema",
+          "hex": "#EADCC9",
+          "image": "https://images.unsplash.com/photo-1551803091-e20673f15770?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1551803091-e20673f15770?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 205,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "carteras",
+      "name": "Cartera Tote de Cuero Vacuno Estructurado 'Atelier'",
+      "price": 125,
+      "originalPrice": 155,
+      "rating": 5,
+      "reviewsCount": 180,
+      "badgeLabel": "Piel Artesanal",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Piel de curtido vegetal con herrajes bañados en latón cepillado dorado. Compartimento para laptop y organizadores internos.",
+      "sizes": [
+        "Única (38x28x14 cm)"
+      ],
+      "colors": [
+        {
+          "name": "Caramelo Sienna",
+          "hex": "#A0522D",
+          "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 206,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "carteras",
+      "name": "Bolso Bandolera Crossbody de Media Luna en Piel",
+      "price": 68,
+      "originalPrice": 85,
+      "rating": 4.9,
+      "reviewsCount": 135,
+      "badgeLabel": "Más Vendido",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Silueta minimalista en piel pulida. Asa regulable para llevar al hombro o cruzada como bandolera chic.",
+      "sizes": [
+        "Única (24x18 cm)"
+      ],
+      "colors": [
+        {
+          "name": "Marrón Tostado",
+          "hex": "#795548",
+          "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 207,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "collares",
+      "name": "Collar Medalla Numismática en Baño de Oro 18K Vermeil",
+      "price": 38,
+      "originalPrice": 50,
+      "rating": 4.9,
+      "reviewsCount": 110,
+      "badgeLabel": "Joyería Fina",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Colgante circular de inspiración clásica grecorromana con acabado texturizado a mano. Hipoalergénico y libre de níquel.",
+      "sizes": [
+        "50 cm regulable"
+      ],
+      "colors": [
+        {
+          "name": "Oro 18K",
+          "hex": "#CBA135",
+          "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 208,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Sandalias de Tiras Finas en Cuero Nude con Tacón Bloque",
+      "price": 89,
+      "originalPrice": 115,
+      "rating": 4.8,
+      "reviewsCount": 62,
+      "badgeLabel": "Confort Chic",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tacón ergonómico de 5cm y plantilla acolchada con memoria. El complemento ideal para vestidos de lino y eventos.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "Cuero Nude",
+          "hex": "#E3C9B2",
+          "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 209,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "fragancias",
+      "subcategory": "perfumes",
+      "name": "Eau de Parfum 'Santal Nébuleuse' (100ml)",
+      "price": 95,
+      "originalPrice": 125,
+      "rating": 5,
+      "reviewsCount": 220,
+      "badgeLabel": "Firma Olfativa",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Acorde sedoso de sándalo blanco, flores de iris y bergamota calabresa con una base limpia de almizcle blanco.",
+      "sizes": [
+        "50 ml",
+        "100 ml"
+      ],
+      "colors": [
+        {
+          "name": "Frasco Cristal Ámbar",
+          "hex": "#EADCC9",
+          "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 210,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "relojes",
+      "name": "Reloj Joya Cuadrado Esfera Nácar & Malla Milanesa",
+      "price": 145,
+      "originalPrice": 180,
+      "rating": 4.9,
+      "reviewsCount": 72,
+      "badgeLabel": "Edición Joya",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Caja ultrafina de 6mm con esfera genuina de nácar australiano y correa de eslabones milaneses entrelazados.",
+      "sizes": [
+        "28x32 mm"
+      ],
+      "colors": [
+        {
+          "name": "Oro Rosé Nácar",
+          "hex": "#E8C5B0",
+          "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 211,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Vestido Lencero de Satén de Seda con Tirantes Espagueti",
+      "price": 85,
+      "originalPrice": 105,
+      "rating": 4.9,
+      "reviewsCount": 88,
+      "badgeLabel": "Seda Natural",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte al bies en satén de seda pura con escote fluido en cascada y espalda sutilmente descubierta.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Verde Salvia",
+          "hex": "#C1CDC0",
+          "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 212,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Caftán Bohemio de Lino Puro con Aberturas Laterales",
+      "price": 74,
+      "originalPrice": 92,
+      "rating": 4.8,
+      "reviewsCount": 65,
+      "badgeLabel": "Edición Resort",
+      "tag": "sale",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Diseño holgado de escote en V con mangas acampanadas tres cuartos y lino lavado de densidad ligera.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Cala",
+          "hex": "#FFFFFF",
+          "image": "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 213,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Traje Femenino Chaqueta Entallada & Pantalón Crema",
+      "price": 155,
+      "originalPrice": 195,
+      "rating": 5,
+      "reviewsCount": 94,
+      "badgeLabel": "Sastrería Dama",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Conjunto dos piezas sartorial para mujer con solapa redondeada y pantalón recto de pinzas refinadas.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Crema Vainilla",
+          "hex": "#F5F0E6",
+          "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 214,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "trajes",
+      "name": "Trench Coat Fluido de Algodón Cepillado con Cinturón",
+      "price": 165,
+      "originalPrice": 210,
+      "rating": 4.9,
+      "reviewsCount": 81,
+      "badgeLabel": "Icono Atemporal",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Gabardina clásica desestructurada con botones carey, canesú trasero ventilado y forro de satén suave.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Beige Miel",
+          "hex": "#D2B48C",
+          "image": "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 215,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Sartorial Recto de Lino y Seda Cruda",
+      "price": 64,
+      "originalPrice": 80,
+      "rating": 4.8,
+      "reviewsCount": 77,
+      "badgeLabel": "Corte Puro",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tiro medio con pretina limpia sin trabillas. Caída vertical con pliegues planchados al centro.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Piedra Claro",
+          "hex": "#DDD5CA",
+          "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 216,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "carteras",
+      "name": "Clutch Estructurado en Piel Grabada con Cierre Dorado",
+      "price": 82,
+      "originalPrice": 105,
+      "rating": 4.9,
+      "reviewsCount": 59,
+      "badgeLabel": "Bolso Gala",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Caja rígida forrada en piel saffiano con broche geométrico en baño de oro de 24 quilates.",
+      "sizes": [
+        "22x12 cm"
+      ],
+      "colors": [
+        {
+          "name": "Marfil & Oro",
+          "hex": "#FFF8DC",
+          "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 217,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "collares",
+      "name": "Pendientes de Aro Esculpidos con Baño de Oro 18K",
+      "price": 42,
+      "originalPrice": 55,
+      "rating": 5,
+      "reviewsCount": 124,
+      "badgeLabel": "Joyería Dama",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Diseño orgánico con superficie martillada que refleja destellos dorados con sutileza. Peso pluma ultraligero.",
+      "sizes": [
+        "25 mm"
+      ],
+      "colors": [
+        {
+          "name": "Oro 18K Martillado",
+          "hex": "#DAA520",
+          "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 218,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "collares",
+      "name": "Pulsera Rígida Minimalista en Oro 18K & Circonita",
+      "price": 52,
+      "originalPrice": 68,
+      "rating": 4.8,
+      "reviewsCount": 91,
+      "badgeLabel": "Fina Elegancia",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Brazalete con bisagra oculta y microcirconitas engarzadas en garra invisible. Diseño para llevar en solitario o apilado.",
+      "sizes": [
+        "Ajuste Fino 17 cm"
+      ],
+      "colors": [
+        {
+          "name": "Oro 18K Amarillo",
+          "hex": "#FFD700",
+          "image": "https://images.unsplash.com/photo-1717605383946-96c6884c36b4?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1717605383946-96c6884c36b4?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 219,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Mules de Piel Nappa con Tacón Escultural de 6cm",
+      "price": 98,
+      "originalPrice": 125,
+      "rating": 4.9,
+      "reviewsCount": 84,
+      "badgeLabel": "Tendencia",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Puntera cuadrada con pala ancha que sujeta el empeine. Tacón geométrico lacado y plantilla acolchada.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "Cuero Miel",
+          "hex": "#C68E56",
+          "image": "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 220,
+      "departments": [
+        "mujer"
+      ],
+      "infantSegment": null,
+      "category": "accesorios",
+      "subcategory": "relojes",
+      "name": "Reloj Minimalista Caja Ovalada Correa Piel Suave",
+      "price": 160,
+      "originalPrice": 200,
+      "rating": 4.9,
+      "reviewsCount": 76,
+      "badgeLabel": "Relojería Fina",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Esfera blanca satinada limpia sin números con agujas doradas tipo espada y correa de becerro italiano beige.",
+      "sizes": [
+        "26 mm"
+      ],
+      "colors": [
+        {
+          "name": "Caja Oro & Piel Crema",
+          "hex": "#EAD6C0",
+          "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 301,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "ropa",
+      "subcategory": "conjuntos",
+      "name": "Pelele de Lino Orgánico & Algodón con Botones Madera",
+      "price": 28,
+      "originalPrice": 36,
+      "rating": 5,
+      "reviewsCount": 56,
+      "badgeLabel": "100% Orgánico",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tejido hipoalergénico ultra suave prelavado para proteger la piel sensible del bebé. Corchetes inferiores para cambio de pañal fácil.",
+      "sizes": [
+        "0-3m",
+        "3-6m",
+        "6-12m",
+        "12-18m"
+      ],
+      "colors": [
+        {
+          "name": "Arena Natural",
+          "hex": "#EDE4D8",
+          "image": "https://images.unsplash.com/photo-1622290291720-ac961c43ee30?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622290291720-ac961c43ee30?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 302,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Patucos Primeros Pasos en Cuero de Curtido Vegetal",
+      "price": 24,
+      "originalPrice": 32,
+      "rating": 4.9,
+      "reviewsCount": 43,
+      "badgeLabel": "Suela Flexible",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Piel ecológica transpirable con elástico al tobillo. Respeta el desarrollo natural del pie del bebé sin forzar el puente.",
+      "sizes": [
+        "0-6m",
+        "6-12m",
+        "12-18m"
+      ],
+      "colors": [
+        {
+          "name": "Caramelo Miel",
+          "hex": "#C79C6E",
+          "image": "https://images.unsplash.com/photo-1517236703105-9ec38fec32a3?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1517236703105-9ec38fec32a3?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 303,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninos",
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Camisa Cuello Mao en Lino Puro para Niño",
+      "price": 35,
+      "originalPrice": 45,
+      "rating": 4.9,
+      "reviewsCount": 67,
+      "badgeLabel": "Ceremonia & Diario",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Corte clásico fresco con tapeta semi-abierta y botones de nácar natural. Ideal para eventos familiares o días soleados.",
+      "sizes": [
+        "2-3a",
+        "4-5a",
+        "6-7a",
+        "8-9a"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Marfil",
+          "hex": "#FAF8F5",
+          "image": "https://images.unsplash.com/photo-1622290291165-d341f1938b8a?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622290291165-d341f1938b8a?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 304,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninos",
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Bermuda Sastre de Lino con Cintura Ajustable para Niño",
+      "price": 29,
+      "originalPrice": 38,
+      "rating": 4.8,
+      "reviewsCount": 51,
+      "badgeLabel": "Ajuste Interior",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Cinturilla elástica con botones internos para adaptarse al crecimiento. Tejido ligero y resistente a juegos activos.",
+      "sizes": [
+        "2-3a",
+        "4-5a",
+        "6-7a",
+        "8-9a"
+      ],
+      "colors": [
+        {
+          "name": "Arena Tostada",
+          "hex": "#D6C7B2",
+          "image": "https://images.unsplash.com/photo-1622218286192-95f6a20083c7?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622218286192-95f6a20083c7?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 305,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninas",
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Vestido Niña en Lino con Vuelo & Lazos en Hombro",
+      "price": 42,
+      "originalPrice": 55,
+      "rating": 5,
+      "reviewsCount": 78,
+      "badgeLabel": "Favorito Niña",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Confección artesanal con doble forro de gasa de algodón. Lazos ajustables en los tirantes que crecen con la niña.",
+      "sizes": [
+        "2-3a",
+        "4-5a",
+        "6-7a",
+        "8-9a"
+      ],
+      "colors": [
+        {
+          "name": "Rosa Empolvado",
+          "hex": "#E8C8C4",
+          "image": "https://images.unsplash.com/photo-1684244160171-97f5dac39204?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1684244160171-97f5dac39204?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 306,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninas",
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Bailarinas Mary Jane en Piel Suave con Hebilla",
+      "price": 36,
+      "originalPrice": 48,
+      "rating": 4.9,
+      "reviewsCount": 39,
+      "badgeLabel": "Piel Blanda",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Plantilla antibacteriana con acolchado en talón para evitar rozaduras. Suela de goma antideslizante flexible.",
+      "sizes": [
+        "24",
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "colors": [
+        {
+          "name": "Nude Marfil",
+          "hex": "#EFE5D8",
+          "image": "https://images.unsplash.com/photo-1513091250092-b06c2b7981bc?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1513091250092-b06c2b7981bc?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 307,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "accesorios",
+      "subcategory": "accesorios",
+      "name": "Manta Arrullo Tejida en Punto Bobo Algodón Orgánico",
+      "price": 32,
+      "originalPrice": 42,
+      "rating": 5,
+      "reviewsCount": 89,
+      "badgeLabel": "Regalo Ideal",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Medidas 90x90 cm. Transpirable, cálida y de tacto nube, certificada GOTS para envolver con serenidad al recién nacido.",
+      "sizes": [
+        "90x90 cm"
+      ],
+      "colors": [
+        {
+          "name": "Avena Crema",
+          "hex": "#EDE6DA",
+          "image": "https://images.unsplash.com/photo-1560859259-fcf2b952aed8?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1560859259-fcf2b952aed8?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 308,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "ropa",
+      "subcategory": "conjuntos",
+      "name": "Ranita con Tirantes Cruzados en Muselina de Algodón",
+      "price": 22,
+      "originalPrice": 28,
+      "rating": 4.8,
+      "reviewsCount": 34,
+      "badgeLabel": "Suavidad Pura",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Doble capa de gasa arrugada de algodón 100% que no necesita plancha. Elásticos suaves en piernas para máxima holgura.",
+      "sizes": [
+        "0-3m",
+        "3-6m",
+        "6-12m"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Crudo",
+          "hex": "#F7F5F0",
+          "image": "https://images.unsplash.com/photo-1622290319146-7b63df48a635?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622290319146-7b63df48a635?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 309,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "ropa",
+      "subcategory": "conjuntos",
+      "name": "Peto en Piqué de Algodón con Bolsillo Frontal",
+      "price": 26,
+      "originalPrice": 34,
+      "rating": 4.9,
+      "reviewsCount": 41,
+      "badgeLabel": "Clásico Bebé",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Tirantes regulables con dos posiciones de botón. Tejido transpirable de panal de abeja fino.",
+      "sizes": [
+        "3-6m",
+        "6-12m",
+        "12-18m"
+      ],
+      "colors": [
+        {
+          "name": "Celeste Empolvado",
+          "hex": "#D0DDE5",
+          "image": "https://images.unsplash.com/photo-1569974641446-22542de88536?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1569974641446-22542de88536?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 310,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninas",
+      "category": "ropa",
+      "subcategory": "vestidos",
+      "name": "Vestido Nido de Abeja Bordado a Mano en Algodón",
+      "price": 46,
+      "originalPrice": 58,
+      "rating": 5,
+      "reviewsCount": 63,
+      "badgeLabel": "Bordado Artesano",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Puntadas smock tradicionales en el pecho con hilos a contraste y cuello redondo con puntilla francesa de valenciennes.",
+      "sizes": [
+        "2-3a",
+        "4-5a",
+        "6-7a",
+        "8-9a"
+      ],
+      "colors": [
+        {
+          "name": "Blanco & Rosa",
+          "hex": "#FFF0F5",
+          "image": "https://images.unsplash.com/photo-1560506840-ec148e82a604?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1560506840-ec148e82a604?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 311,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninas",
+      "category": "ropa",
+      "subcategory": "conjuntos",
+      "name": "Blusa Cuello Volante & Falda Pantalón Lino Niña",
+      "price": 38,
+      "originalPrice": 48,
+      "rating": 4.8,
+      "reviewsCount": 47,
+      "badgeLabel": "Comodidad Niña",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Conjunto dos piezas: blusita sin mangas con volante en sisa y falda pantalón con goma en cintura que permite libertad de movimiento.",
+      "sizes": [
+        "3-4a",
+        "5-6a",
+        "7-8a"
+      ],
+      "colors": [
+        {
+          "name": "Arena & Fresas",
+          "hex": "#F3ECE1",
+          "image": "https://images.unsplash.com/photo-1766918780914-e19d9de76d85?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1766918780914-e19d9de76d85?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 312,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninas",
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Sandalias de Piel con Tiras Cruzadas para Niña",
+      "price": 34,
+      "originalPrice": 44,
+      "rating": 4.9,
+      "reviewsCount": 38,
+      "badgeLabel": "Suela Ergonómica",
+      "tag": "sale",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Piel natural suave que se adapta sin rozar. Plantilla de corcho y látex con soporte de arco.",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        {
+          "name": "Cuero Dorado Suave",
+          "hex": "#E8D8B8",
+          "image": "https://images.unsplash.com/photo-1497319892902-e0a47680bb6b?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1497319892902-e0a47680bb6b?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 313,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninos",
+      "category": "ropa",
+      "subcategory": "camisas",
+      "name": "Guayabera Infantil en Lino Blanco con Alforzas",
+      "price": 36,
+      "originalPrice": 46,
+      "rating": 4.9,
+      "reviewsCount": 52,
+      "badgeLabel": "Ceremonia",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Cuatro bolsillos frontales y alforzado artesanal fino. Confección fresca y señorial para niños en ocasiones especiales.",
+      "sizes": [
+        "3-4a",
+        "5-6a",
+        "7-8a",
+        "9-10a"
+      ],
+      "colors": [
+        {
+          "name": "Blanco Puro",
+          "hex": "#FFFFFF",
+          "image": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 314,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninos",
+      "category": "ropa",
+      "subcategory": "pantalones",
+      "name": "Pantalón Chino Recto en Algodón Lavado para Niño",
+      "price": 32,
+      "originalPrice": 40,
+      "rating": 4.8,
+      "reviewsCount": 44,
+      "badgeLabel": "Resistente & Suave",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Sarga elástica resistente al desgaste con botón y cremallera reforzados más elástico de ajuste interior.",
+      "sizes": [
+        "3-4a",
+        "5-6a",
+        "7-8a",
+        "9-10a"
+      ],
+      "colors": [
+        {
+          "name": "Azul Marino",
+          "hex": "#223A5E",
+          "image": "https://images.unsplash.com/photo-1616666428759-679a7d578307?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1616666428759-679a7d578307?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 315,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "ninos",
+      "category": "calzado",
+      "subcategory": "calzado",
+      "name": "Mocasines Infantiles en Ante con Pespuntes Artesanales",
+      "price": 39,
+      "originalPrice": 50,
+      "rating": 5,
+      "reviewsCount": 47,
+      "badgeLabel": "Hecho a Mano",
+      "tag": "bestseller",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Piel de ante suave no rígida con suela de tacos de goma que ofrece agarre y seguridad al caminar.",
+      "sizes": [
+        "27",
+        "29",
+        "31",
+        "33",
+        "35"
+      ],
+      "colors": [
+        {
+          "name": "Gris Topo",
+          "hex": "#8A847C",
+          "image": "https://images.unsplash.com/photo-1438962136829-452260720431?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1438962136829-452260720431?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 316,
+      "departments": [
+        "infantil"
+      ],
+      "infantSegment": "bebes",
+      "category": "accesorios",
+      "subcategory": "accesorios",
+      "name": "Capota & Patucos en Punto Suave Primera Puesta",
+      "price": 25,
+      "originalPrice": 32,
+      "rating": 5,
+      "reviewsCount": 71,
+      "badgeLabel": "Primera Puesta",
+      "tag": "new",
+      "isUnisex": false,
+      "isDemoData": true,
+      "description": "Set de dos piezas en algodón dralón hipoalergénico con cintas de raso para atar suavemente bajo la barbilla.",
+      "sizes": [
+        "0-1m",
+        "1-3m"
+      ],
+      "colors": [
+        {
+          "name": "Crudo Nieve",
+          "hex": "#FAF6F0",
+          "image": "https://images.unsplash.com/photo-1542355581-caf7454785ca?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "image": "https://images.unsplash.com/photo-1542355581-caf7454785ca?q=80&w=800&auto=format&fit=crop"
+    }
+  ],
+  "departments": {
+    "hombre": {
+      "name": "Hombre",
+      "heroTitle": "Sastrería Serena & Cortes Nobles",
+      "heroSubtitle": "Piezas contemporáneas elaboradas en lino europeo, sedas transpirables y accesorios en cuero artesanal para el guardarropa masculino.",
+      "heroBadge": "COLECCIÓN CABALLERO 2026",
+      "heroBg": "linear-gradient(180deg, rgba(23, 21, 19, 0.25) 0%, rgba(23, 21, 19, 0.78) 100%), url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1920&auto=format&fit=crop')",
+      "lookTitle": "El Look Completo: Sastrería de Lino & Cronógrafo",
+      "lookDesc": "Estilismo sobrio de sastrería desestructurada en lino crudo, combinado con nuestro cronógrafo suizo y extracto de tabaco ahumado.",
+      "lookImage": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop",
+      "lookHotspots": [
+        {
+          "top": "38%",
+          "left": "48%",
+          "productId": 101,
+          "label": "Traje Dos Piezas en Lino"
+        },
+        {
+          "top": "68%",
+          "left": "75%",
+          "productId": 108,
+          "label": "Reloj Cronógrafo Suizo"
+        },
+        {
+          "top": "25%",
+          "left": "20%",
+          "productId": 110,
+          "label": "Extrait Oud & Tabac"
+        }
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "label": "Toda la Colección"
+        },
+        {
+          "id": "trajes",
+          "label": "Trajes & Sastrería"
+        },
+        {
+          "id": "camisas",
+          "label": "Camisas & Básicos"
+        },
+        {
+          "id": "pantalones",
+          "label": "Pantalones Sastre"
+        },
+        {
+          "id": "calzado",
+          "label": "Calzado Artesanal"
+        },
+        {
+          "id": "relojes",
+          "label": "Relojería Fina"
+        },
+        {
+          "id": "billeteras",
+          "label": "Marroquinería"
+        },
+        {
+          "id": "accesorios",
+          "label": "Joyería & Accesorios"
+        },
+        {
+          "id": "perfumes",
+          "label": "Fragancias de Autor"
+        }
+      ]
+    },
+    "mujer": {
+      "name": "Mujer",
+      "heroTitle": "Siluetas Fluidas & Caídas Atemporales",
+      "heroSubtitle": "Prendas que acarician el cuerpo con soltura: vestidos de seda lavada, blazers de corte limpio, marroquinería y joyería en oro 18K.",
+      "heroBadge": "COLECCIÓN DAMA 2026",
+      "heroBg": "linear-gradient(180deg, rgba(23, 21, 19, 0.25) 0%, rgba(23, 21, 19, 0.78) 100%), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crop')",
+      "lookTitle": "El Look Completo: Seda Lavada & Bolso Atelier",
+      "lookDesc": "Armonía entre texturas ligeras y accesorios de presencia: vestido camisero en seda, bolso estructurado en cuero vacuno y collar en oro 18K.",
+      "lookImage": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1200&auto=format&fit=crop",
+      "lookHotspots": [
+        {
+          "top": "35%",
+          "left": "50%",
+          "productId": 201,
+          "label": "Vestido Camisero de Seda"
+        },
+        {
+          "top": "62%",
+          "left": "28%",
+          "productId": 205,
+          "label": "Cartera Tote Atelier"
+        },
+        {
+          "top": "22%",
+          "left": "48%",
+          "productId": 207,
+          "label": "Collar Medalla Oro 18K"
+        }
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "label": "Toda la Colección"
+        },
+        {
+          "id": "vestidos",
+          "label": "Vestidos & Caídas"
+        },
+        {
+          "id": "trajes",
+          "label": "Blazers & Sastrería"
+        },
+        {
+          "id": "pantalones",
+          "label": "Pantalones Palazzo"
+        },
+        {
+          "id": "carteras",
+          "label": "Carteras & Bolsos"
+        },
+        {
+          "id": "calzado",
+          "label": "Calzado Elegante"
+        },
+        {
+          "id": "collares",
+          "label": "Joyería Fina"
+        },
+        {
+          "id": "relojes",
+          "label": "Relojería Fina"
+        },
+        {
+          "id": "perfumes",
+          "label": "Perfumería de Autor"
+        }
+      ]
+    },
+    "infantil": {
+      "name": "Infantil",
+      "heroTitle": "Universo Infantil: Pureza & Confort Consciente",
+      "heroSubtitle": "Diseñado para la piel delicada: prendas en lino orgánico certificado, algodones puros y calzado respetuoso para bebés, niñas y niños.",
+      "heroBadge": "LÍNEA AURA PETIT 2026",
+      "heroBg": "linear-gradient(180deg, rgba(23, 21, 19, 0.25) 0%, rgba(23, 21, 19, 0.78) 100%), url('https://images.unsplash.com/photo-1522771930-78848d9293e8?q=80&w=1920&auto=format&fit=crop')",
+      "lookTitle": "El Look Completo Petit: Pelele de Lino & Patucos Suaves",
+      "lookDesc": "La ternura del diseño natural: pelele con botones de madera, patucos ergonómicos de cuero suave y manta arrullo en algodón orgánico.",
+      "lookImage": "https://images.unsplash.com/photo-1635874714425-c342060a4c58?q=80&w=1200&auto=format&fit=crop",
+      "lookHotspots": [
+        {
+          "top": "45%",
+          "left": "52%",
+          "productId": 301,
+          "label": "Pelele de Lino Orgánico"
+        },
+        {
+          "top": "78%",
+          "left": "48%",
+          "productId": 302,
+          "label": "Patucos Primeros Pasos"
+        },
+        {
+          "top": "25%",
+          "left": "25%",
+          "productId": 307,
+          "label": "Manta Arrullo Algodón"
+        }
+      ],
+      "segments": [
+        {
+          "id": "all",
+          "label": "Todo Infantil"
+        },
+        {
+          "id": "bebes",
+          "label": "Bebés (0-18m)"
+        },
+        {
+          "id": "ninas",
+          "label": "Niñas (2-9a)"
+        },
+        {
+          "id": "ninos",
+          "label": "Niños (2-9a)"
+        }
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "label": "Todas las Prendas"
+        },
+        {
+          "id": "conjuntos",
+          "label": "Peleles & Monos"
+        },
+        {
+          "id": "vestidos",
+          "label": "Vestidos Niña"
+        },
+        {
+          "id": "camisas",
+          "label": "Camisas Lino Niño"
+        },
+        {
+          "id": "pantalones",
+          "label": "Bermudas & Pantalones"
+        },
+        {
+          "id": "calzado",
+          "label": "Calzado Respetuoso"
+        },
+        {
+          "id": "accesorios",
+          "label": "Mantas & Cuidados"
+        }
+      ]
+    },
+    "all": {
+      "name": "Colección Completa",
+      "heroTitle": "Elegancia Sin Tiempo para Todos",
+      "heroSubtitle": "Descubre nuestra selección global de prendas y accesorios organizados para damas, caballeros y los más pequeños de la casa.",
+      "heroBadge": "CATÁLOGO GLOBAL AURA 2026",
+      "heroBg": "linear-gradient(180deg, rgba(23, 21, 19, 0.3) 0%, rgba(23, 21, 19, 0.8) 100%), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1920&auto=format&fit=crop')",
+      "lookTitle": "El Look Completo: Sastrería & Distinción",
+      "lookDesc": "Una cuidada composición de nuestras piezas insignes que representan la filosofía de lujo silencioso de AURA Studio.",
+      "lookImage": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop",
+      "lookHotspots": [
+        {
+          "top": "38%",
+          "left": "48%",
+          "productId": 101,
+          "label": "Traje Dos Piezas en Lino"
+        },
+        {
+          "top": "68%",
+          "left": "75%",
+          "productId": 108,
+          "label": "Reloj Cronógrafo Suizo"
+        },
+        {
+          "top": "25%",
+          "left": "20%",
+          "productId": 110,
+          "label": "Extrait Oud & Tabac"
+        }
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "label": "Todo el Catálogo"
+        },
+        {
+          "id": "trajes",
+          "label": "Trajes & Blazers"
+        },
+        {
+          "id": "vestidos",
+          "label": "Vestidos"
+        },
+        {
+          "id": "camisas",
+          "label": "Camisas & Tops"
+        },
+        {
+          "id": "pantalones",
+          "label": "Pantalones"
+        },
+        {
+          "id": "carteras",
+          "label": "Carteras & Bolsos"
+        },
+        {
+          "id": "calzado",
+          "label": "Calzado"
+        },
+        {
+          "id": "relojes",
+          "label": "Relojería"
+        },
+        {
+          "id": "perfumes",
+          "label": "Fragancias"
+        }
+      ]
+    }
+  }
+}
